@@ -1,30 +1,32 @@
-## NOT “LET THERE BE”, BUT FORGED
+## Not bestowed from above, but born of reflection
 
-Sim-narrative was not born in the quiet of an office under the rustle of pages. It did not descend as a revelation from above. It crawled out layer by layer from chaos, from reflection and analysis, from dozens of rewritten paragraphs.
+The first story, “Sim-narrative,” was not inspired by muses, and it was not a revelation from above. It became the fruit of my reflections, the fruit of analyses conducted on hundreds of texts.
 
-I wrote for the drawer. But the drawer was in my head.
+I wrote a lot “for the drawer”; that drawer was in my head.
 
-There, in the darkness, lived characters, events, fragments of dialogue. They begged to be let out, but could not take shape. I poured out drafts — raw, blind, screaming. And then the main thing happened: I began to analyze them. Not as a rewriter, but as a researcher.
+In my thoughts, characters were born, events took place, fragments of dialogue sounded. All of this asked to come out, but did not take shape. I splashed out raw stories, but I did not see life in them. The characters and events remained in my head and did not want to live their own lives. And then I began to analyze them as a researcher.
 
-And it began.
+And it took off.
 
-The first story born in sim-narrative drained me dry. Forty versions. Forty times I returned to the beginning, reshaped motivations, analyzed why the hero acted this way and not otherwise. A year ago the method was so-so — it didn’t work, it fell apart, it talked nonsense. But in these reflections, in this battle for every phrase, something new began to sprout.
+The first story born in the sim-narrative exhausted me greatly; there were no fewer than forty versions. Forty times I started again, analyzed why the hero acted this way and not otherwise, searched for his motivations. At first, the sim-narrative method worked poorly and fell apart. But in reflection, in the battle for each layer, the outlines of a new form began to grow—one that had not existed before.
+It was not new chapters of the story that were born—new layers were born.
+The layer of reflection was born from the question: “What does the hero actually feel?”
 
-The layer of reflection was not born out of thin air. It was born from the question: “What does he *really* feel?”
+I analyzed a great deal why the hero acts precisely this way and not otherwise, analyzed his motivations, and suddenly understood: the character has something to say to himself. But not in dialogue—in silence. In a monologue addressed to himself. That is how the second layer appeared.
 
-I analyzed the motives of actions, and suddenly it turned out: the character has something to say to himself. Not in dialogue, not in action — in silence, in a monologue addressed to himself. That is how the second layer appeared.
+The third layer—the log, the report, the system record—arose from my conducting an analysis of the events in the narrative. The analysis brought dry facts to the surface.
 
-The third layer — log, report, system record — arose from the analysis of facts.
+I reflected and analyzed what reality stands behind the events. Where does the action take place? What laws are there? What do documents, statistics, and history say? And one day I understood: let the system speak for itself. Coldly, detachedly, without emotions. That is how the third layer was born.
 
-I reflected and analyzed what reality stood behind the events. Where does the action take place? What are its laws? What do documents, statistics, history say? And one day I understood: let the system speak for itself. Coldly, detachedly, without emotion. That is how the third layer was born.
+There were no random epiphanies, there was no “LET THERE BE SIM-NARRATIVE FROM NOW ON!”
 
-There are no accidental insights. There is no magical “LET THERE BE SIM-NARRATIVE FROM NOW ON!”
+It was long and persistent work. Work when you rewrite one page forty times and still are not sure. Work when your own thoughts stop obeying and slip away. It is work when characters do not obey, resist, go into the shadows, and return only after the hundredth question.
 
-It is **labor**. Long, persistent, often painful. It is when you redo one page forty times and still are not sure. It is when your own thoughts disobey, slip away, go into the shadows and return only after the hundredth question. It is when characters disobey, resist, go into the shadows and return only after the hundredth question.
+The method of writing “Sim-narrative” is documented creative work. The value of my method is not in a beautiful theory, but in the fact that in it the heroes, events, their thoughts, their reflection, and their actions intertwined and began to live independently. They no longer needed me. The stories came alive—the sim-narrative method worked.
 
-Sim-narrative is documented creative work. Its value lies not so much in a beautiful theory as in the fact that each layer appeared from long reflection, trial, and analysis.
+Those who continue this work should remember: all this does not arise by itself. The path requires time, patience, and readiness to deal with difficulties.
 
-Those who continue this work should remember: none of this arises by itself. The path requires time, patience, and a readiness to grapple with difficulties.
+
 
 ---
 
